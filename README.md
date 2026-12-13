@@ -1,3 +1,14 @@
-# ADAM Junior V1.1
-Remplacer les sept fichiers à la racine du dépôt existant, commit, attendre GitHub Pages puis fermer et rouvrir l'application. Les clés locales tasks et stats V1.0 sont conservées. Sauvegarder avant mise à jour. Chrome/Edge HTTPS pour le micro; voix selon système. Aucun serveur ni API payante.
-Cours: texte collé ou fichier TXT, questions saisies manuellement (question | réponse | indice | niveau). Les réponses alternatives sont séparées par ;. Pas de lecture PDF/photo ni génération IA depuis un cours. Les ateliers intégrés sont génériques, non issus des cours du collège. Maths et conversions génèrent des variantes; autres ateliers ont un stock limité. Niveau adaptatif basé sur les réussites sans indice, pas une évaluation scolaire. PRONOTE: liens de connexion et copier-coller des devoirs, pas de synchronisation. Export/import JSON local entre appareils, uniquement avec sauvegardes de confiance. Ne jamais publier les données scolaires ou sauvegardes. Le navigateur peut utiliser un service vocal distant; vérifier les paramètres et consentement parental. Pas de compte parental sécurisé. Tests syntaxiques seulement, recette sur appareils nécessaire.
+# ADAM Junior V1.0 — prototype gratuit
+
+## Publication GitHub Pages
+1. Extraire le ZIP. Créer un dépôt GitHub public, par exemple adam-junior.
+2. Importer les fichiers du dossier (index.html à la racine), sans données scolaires.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Ouvrir le lien HTTPS affiché par Pages. Le code est public, les données locales ne sont pas publiées.
+5. Android Chrome : menu > Installer l’application ou Ajouter à l’écran d’accueil. Surface Edge : menu > Applications > Installer ce site en tant qu’application (libellés variables).
+
+## Essais
+Choisir Fractions, commencer, répondre 20 puis 15/20 puis 23/20. Tester une erreur et un indice. Tester le micro, vérifier la transcription, envoyer. Ajouter un devoir, le cocher, recharger, exporter le bilan. Vérifier le lien PRONOTE officiel du collège. Tester sur les deux appareils avant utilisation autonome.
+
+## Limites
+Pas d'IA générative, conversation libre, scanner, comptes, synchronisation ou intégration PRONOTE automatique. Les quatre ateliers sont fixes et non exhaustifs. Les réponses vocales utilisent la synthèse du navigateur; la reconnaissance peut transmettre l'audio au fournisseur du navigateur et nécessite parfois Internet. Ne pas utiliser le micro si cette transmission n'est pas acceptable. Les données sont locales et accessibles aux personnes utilisant le même profil navigateur; ne pas saisir de données sensibles. Le bilan est exportable manuellement. Aucun hébergement n'a été activé; GitHub Pages gratuit pour dépôt public sous réserve des conditions du service. L'installation et le micro nécessitent un test réel sur les appareils. Aucun mot de passe PRONOTE ne doit être enregistré ici.
