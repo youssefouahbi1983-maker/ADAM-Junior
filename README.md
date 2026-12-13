@@ -1,4 +1,6 @@
-# ADAM Junior V1.0.1 Easy & Voice
-Remplacer les sept fichiers à la racine du dépôt GitHub existant. Sauvegarder les données avant la mise à jour. Attendre Pages, fermer et rouvrir le site; si nécessaire actualiser deux fois ou désinscrire l'ancien service worker dans les outils du navigateur (éviter d'effacer le stockage local).
+# ADAM Junior V1.0.2 Easy & Voice
+Remplacer les douze fichiers à la racine du dépôt GitHub existant. Sauvegarder les données avant la mise à jour. Attendre Pages, fermer et rouvrir le site; si nécessaire actualiser deux fois ou désinscrire l'ancien service worker dans les outils du navigateur (éviter d'effacer le stockage local).
 Dans Espace parents, tester une voix française et régler la vitesse. Les voix dépendent du système; aucune garantie de voix naturelle. Si aucune voix française n'est disponible, installer une voix française dans Windows ou Android. Le micro nécessite HTTPS et permission; Chrome ou Edge selon compatibilité. La transcription est à vérifier avant validation. Les commandes vocales sont limitées aux matières et devoirs.
 Les quatre ateliers originaux sont conservés. Les devoirs et statistiques V1.0 utilisent les mêmes clés locales. PRONOTE est un lien manuel, sans synchronisation. Ne jamais publier les identifiants ou données scolaires. Espace parents séparé visuellement, sans authentification. Pas de caméra ni IA libre. Aucun service payant requis. Tester sur les deux appareils avant utilisation autonome.
+
+Module Odyssée : cinq leçons vocales, 20 QCM, trois PDF élève et corrigés dans l’espace parents. Le questionnaire se fait avec les boutons, l’examen sur papier et la correction par un parent. Les corrigés ne sont pas protégés par authentification.
